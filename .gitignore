@@ -1,14 +1,35 @@
+# Ambientes virtuais e cache do Python/Jupyter
 venv/
-mes_1/dados de energia/
+meu_env/
 __pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Bases de dados, CSVs e tabelas geradas
 *.csv
 *.xlsx
-# Ignorar bases de dados locais
-*.csv
+*.xls
+*.npz
+*.parquet
 dados de energia/
 dados_limpos/
-# Ignorar bases de dados locais
-*.csv
-dados de energia/
-dados_limpos/
-graficos_mensais/
+tabelas_auxiliares/
+resultados_anomalias/
+
+# Pesos e artefatos de modelos treinados
+modelos_treinados/
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Pastas e arquivos de gráficos/imagens
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+graficos_*/
+primeiros graficos/
+Destaques Potência Ativa Diária/
+Destaques Tensão e Corrente Diária/
